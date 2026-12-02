@@ -1,6 +1,8 @@
 # -My-horse-
 Группа: 10-И-3
+
 Электронная почта: asrogozhina@edu.hse.ru
+
 Tg: @leygerinxv
 
 "My horse"
