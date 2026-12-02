@@ -4,7 +4,6 @@
 Tg: @leygerinxv
 
 "My horse"
-ку
 
 ЦЕЛЕВАЯ АУДИТОРИЯ
 
